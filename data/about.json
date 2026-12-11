@@ -1,0 +1,34 @@
+{
+ "region": "충북 영동군 설계리",
+ "nameEn": "U1 University Yeongdong Campus",
+ "added": "2026-12-11",
+ "rank": 196,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "CPU",
+   "campus": "충북도립대학교",
+   "km": 23.3
+  },
+  {
+   "code": "GIMCHEON",
+   "campus": "김천대학교",
+   "km": 26.0
+  },
+  {
+   "code": "KBCH",
+   "campus": "경북보건대학교",
+   "km": 26.4
+  },
+  {
+   "code": "JOONGBU-GEUMSAN",
+   "campus": "중부대학교 충청캠퍼스",
+   "km": 31.2
+  },
+  {
+   "code": "DJU",
+   "campus": "대전대학교",
+   "km": 34.1
+  }
+ ]
+}
